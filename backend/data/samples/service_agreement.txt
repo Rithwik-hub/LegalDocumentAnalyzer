@@ -1,0 +1,61 @@
+MASTER SERVICE AGREEMENT
+
+This Master Service Agreement ("Agreement") is entered into as of January 1, 2025, by and between TechCorp Solutions Inc., a corporation organized under the laws of Delaware ("Client"), and GlobalServe Consulting LLC, a limited liability company organized under the laws of California ("Contractor").
+
+WHEREAS, the Client desires to engage the Contractor to provide certain professional services, and the Contractor desires to provide such services, subject to the terms and conditions set forth herein.
+
+1. SCOPE OF SERVICES
+
+The Contractor shall provide the professional consulting services as described in the Statement of Work attached hereto as Exhibit A. The Contractor shall perform all services in a professional and workmanlike manner consistent with industry standards.
+
+2. TERM AND RENEWAL
+
+This Agreement shall commence on the Effective Date and shall continue for an initial term of two (2) years. This Agreement shall automatically renew for successive one (1) year periods unless either party provides written notice of non-renewal at least ninety (90) days prior to the end of the then-current term.
+
+3. COMPENSATION AND PAYMENT
+
+The Client shall pay the Contractor in accordance with the fee schedule set forth in Exhibit B. Payment shall be due within thirty (30) days of receipt of a valid invoice. Late payments shall accrue interest at a rate of 1.5% per month.
+
+4. INTELLECTUAL PROPERTY
+
+All intellectual property, inventions, discoveries, work product, and deliverables created by the Contractor in the performance of services under this Agreement shall be the sole and exclusive property of the Client. The Contractor hereby irrevocably assigns all rights, title, and interest, including all patent rights, copyrights, trade secrets, and other intellectual property rights in and to all work product to the Client. The Contractor waives all moral rights in the deliverables.
+
+5. CONFIDENTIALITY
+
+The Contractor shall maintain strict confidentiality of all proprietary information, trade secrets, business strategies, client lists, and technical data disclosed by the Client. This confidentiality obligation shall survive termination of this Agreement and continue in perpetuity. Any unauthorized disclosure shall result in immediate termination and the Contractor shall be liable for all resulting damages without limitation.
+
+6. INDEMNIFICATION
+
+The Contractor shall indemnify, defend, and hold harmless the Client, its officers, directors, employees, and agents from and against any and all claims, damages, losses, costs, and expenses (including reasonable attorneys' fees) arising from or related to: (a) the Contractor's breach of this Agreement; (b) the Contractor's negligence or willful misconduct; (c) any third-party claims arising from the services; (d) any violation of applicable law by the Contractor. This indemnification obligation shall be unlimited and shall survive termination.
+
+7. LIMITATION OF LIABILITY
+
+In no event shall the Client be liable to the Contractor for any indirect, incidental, special, consequential, or punitive damages, regardless of the cause of action or theory of liability. The Client's total aggregate liability under this Agreement shall not exceed the fees paid to the Contractor in the three (3) months preceding the claim. The Contractor's liability shall be unlimited.
+
+8. TERMINATION
+
+The Client may terminate this Agreement at any time, with or without cause, upon fourteen (14) days written notice to the Contractor. The Contractor may terminate this Agreement only for cause upon sixty (60) days written notice, provided that the Client has failed to cure the breach within such notice period. Upon termination by the Client for convenience, the Contractor shall not be entitled to any compensation for work not yet performed or any termination fees.
+
+9. NON-COMPETE AND NON-SOLICITATION
+
+During the term of this Agreement and for a period of two (2) years following termination for any reason, the Contractor shall not: (a) directly or indirectly provide services to any competitor of the Client identified in Exhibit C; (b) solicit any client, customer, or employee of the Client; (c) engage in any business activity that competes with the Client's business worldwide.
+
+10. INSURANCE
+
+The Contractor shall maintain, at its own expense, comprehensive general liability insurance with coverage of not less than $5,000,000 per occurrence and professional liability insurance of not less than $2,000,000 per claim.
+
+11. GOVERNING LAW AND DISPUTE RESOLUTION
+
+This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to its conflict of laws principles. Any disputes shall be resolved through binding arbitration in Wilmington, Delaware.
+
+12. ENTIRE AGREEMENT
+
+This Agreement, together with all Exhibits, constitutes the entire agreement between the parties and supersedes all prior negotiations, representations, and agreements. This Agreement may only be modified by a written instrument signed by both parties.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+TechCorp Solutions Inc.                    GlobalServe Consulting LLC
+By: ___________________________           By: ___________________________
+Name: John Smith                           Name: Sarah Johnson
+Title: Chief Executive Officer             Title: Managing Partner
+Date: January 1, 2025                     Date: January 1, 2025

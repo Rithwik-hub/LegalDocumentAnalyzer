@@ -1,0 +1,24 @@
+.glass-card {
+  background: rgba(30, 41, 59, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: 16px;
+}
+
+.risk-critical { border-left: 4px solid #ef4444; }
+.risk-high { border-left: 4px solid #f97316; }
+.risk-medium { border-left: 4px solid #eab308; }
+.risk-low { border-left: 4px solid #22c55e; }
+
+.highlight-critical { background: rgba(239, 68, 68, 0.3); padding: 0 2px; border-radius: 2px; }
+.highlight-high { background: rgba(249, 115, 22, 0.3); padding: 0 2px; border-radius: 2px; }
+.highlight-medium { background: rgba(234, 179, 8, 0.2); padding: 0 2px; border-radius: 2px; }
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(99, 102, 241, 0.3); }
+  50% { box-shadow: 0 0 40px rgba(99, 102, 241, 0.6); }
+}
+
+.upload-zone:hover {
+  animation: pulse-glow 2s infinite;
+}

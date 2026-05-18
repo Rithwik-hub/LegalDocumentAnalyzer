@@ -1,0 +1,56 @@
+EMPLOYMENT AGREEMENT
+
+This Employment Agreement ("Agreement") is entered into as of March 1, 2024, by and between MegaCorp Technologies Ltd. ("Employer") and John Davidson ("Employee").
+
+1. POSITION AND DUTIES
+
+The Employer hereby employs the Employee as a Senior Software Engineer. The Employee shall perform all duties as assigned by the Employer, including but not limited to duties outside the scope of the initial job description as determined by the Employer in its sole discretion. The Employee agrees to devote full-time effort exclusively to the Employer and shall not engage in any outside employment, consulting, or business activity without prior written approval from the Employer.
+
+2. COMPENSATION
+
+The Employee shall receive an annual base salary of $95,000 payable in bi-weekly installments. The Employer reserves the right to modify compensation at any time without prior notice. Bonuses, if any, shall be entirely at the Employer's discretion and shall not constitute a contractual obligation. The Employee acknowledges that no bonus payment in any year creates an expectation of future bonus payments.
+
+3. INTELLECTUAL PROPERTY AND WORK PRODUCT
+
+All work product, inventions, discoveries, improvements, software, designs, and creative works developed by the Employee during the term of employment, whether during or outside of working hours, whether or not related to the Employer's business, shall be the sole and exclusive property of the Employer. The Employee hereby irrevocably assigns all rights, title, and interest in such work product to the Employer. This assignment includes all patents, copyrights, trade secrets, and other intellectual property rights worldwide in perpetuity.
+
+4. NON-COMPETE COVENANT
+
+For a period of three (3) years following termination of employment for any reason, the Employee shall not directly or indirectly work for, consult with, or have any financial interest in any business that competes with the Employer within a 200-mile radius of any Employer office location. The Employee acknowledges this restriction is reasonable given the sensitive nature of the Employer's business.
+
+5. NON-SOLICITATION
+
+For a period of two (2) years following termination, the Employee shall not solicit or attempt to solicit any client, customer, vendor, or employee of the Employer. The Employee shall not interfere with or disrupt any business relationship of the Employer.
+
+6. TERMINATION
+
+The Employer may terminate this Agreement at any time, with or without cause, with or without notice. Upon termination by the Employer without cause, the Employee shall receive two (2) weeks of severance pay. The Employee must provide ninety (90) days written notice prior to voluntary resignation. If the Employee fails to provide the required notice period, the Employee shall forfeit any accrued but unpaid vacation time and shall pay the Employer liquidated damages equal to ninety (90) days of base salary.
+
+7. CONFIDENTIALITY
+
+The Employee shall maintain strict confidentiality regarding all proprietary information of the Employer during and after employment. This obligation shall survive termination indefinitely. Breach of confidentiality shall result in immediate termination and the Employee shall be liable for liquidated damages of $250,000 per incident.
+
+8. BENEFITS AND LEAVE
+
+The Employee shall be eligible for standard benefits as determined by the Employer's policies, which may be modified or eliminated at any time at the Employer's sole discretion. Vacation time shall accrue at a rate of ten (10) days per year. Unused vacation time shall not carry over to subsequent years and shall not be paid out upon termination unless required by applicable law.
+
+9. ARBITRATION AND DISPUTE RESOLUTION
+
+Any disputes arising under or in connection with this Agreement shall be resolved through binding arbitration administered by a panel selected by the Employer. The arbitration shall be conducted in the Employer's headquarters city. The Employee waives any right to participate in class action proceedings and waives the right to a jury trial. Each party shall bear its own costs; however, if the Employee initiates arbitration and does not prevail, the Employee shall reimburse the Employer's legal costs.
+
+10. MODIFICATION AND ASSIGNMENT
+
+The Employer reserves the right to modify any terms of this Agreement with thirty (30) days written notice to the Employee. Continued employment after such notice constitutes acceptance of the modified terms. The Employer may freely assign this Agreement to any successor or affiliate. The Employee may not assign any rights or obligations under this Agreement.
+
+11. GARDEN LEAVE
+
+Upon notice of termination by either party, the Employer may place the Employee on garden leave for up to six (6) months during which the Employee shall remain employed but shall not attend the workplace or contact clients. During garden leave, the Employee shall receive base salary only, with no bonus or benefits accrual.
+
+12. CLAWBACK PROVISION
+
+If the Employee voluntarily resigns within twenty-four (24) months of receiving any signing bonus, relocation assistance, or training investment exceeding $5,000, the Employee shall repay the full amount within thirty (30) days of the resignation date. Failure to repay shall accrue interest at 18% per annum.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+Employer: MegaCorp Technologies Ltd.
+Employee: John Davidson

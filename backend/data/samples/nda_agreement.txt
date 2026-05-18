@@ -1,0 +1,48 @@
+NON-DISCLOSURE AGREEMENT
+
+This Non-Disclosure Agreement ("Agreement") is entered into as of January 15, 2024, by and between TechVault Corporation ("Disclosing Party") and SmallStart Inc. ("Receiving Party").
+
+1. DEFINITION OF CONFIDENTIAL INFORMATION
+
+"Confidential Information" shall mean any and all information, whether written, oral, electronic, or visual, disclosed by the Disclosing Party to the Receiving Party, including but not limited to trade secrets, business plans, financial data, customer lists, technical specifications, source code, algorithms, marketing strategies, and any other proprietary information. The Receiving Party acknowledges that all information shared by the Disclosing Party shall be presumed confidential unless explicitly marked otherwise in writing by the Disclosing Party.
+
+2. OBLIGATIONS OF RECEIVING PARTY
+
+The Receiving Party agrees to hold all Confidential Information in strict confidence and shall not disclose, publish, or otherwise disseminate such information to any third party without the prior written consent of the Disclosing Party. The Receiving Party shall use the Confidential Information solely for the purpose of evaluating a potential business relationship and for no other purpose whatsoever. The Receiving Party shall protect the Confidential Information with at least the same degree of care it uses to protect its own confidential information, but in no event less than reasonable care.
+
+3. NON-COMPETE AND NON-SOLICITATION
+
+During the term of this Agreement and for a period of five (5) years following its termination, the Receiving Party shall not directly or indirectly engage in any business that competes with the Disclosing Party's current or planned business activities. Furthermore, the Receiving Party shall not solicit, hire, or attempt to hire any employee, contractor, or consultant of the Disclosing Party for a period of three (3) years after termination.
+
+4. INTELLECTUAL PROPERTY ASSIGNMENT
+
+Any ideas, inventions, improvements, or developments conceived by the Receiving Party during the term of this Agreement that relate in any way to the Disclosing Party's business shall be deemed the exclusive property of the Disclosing Party. The Receiving Party hereby assigns all right, title, and interest in such intellectual property to the Disclosing Party without additional compensation.
+
+5. TERM AND TERMINATION
+
+This Agreement shall remain in effect for an initial period of three (3) years from the date of execution. The Agreement shall automatically renew for successive one (1) year periods unless terminated by the Disclosing Party with thirty (30) days written notice. The Receiving Party may not terminate this Agreement without the express written consent of the Disclosing Party. The confidentiality obligations shall survive termination and continue indefinitely.
+
+6. REMEDIES AND PENALTIES
+
+The Receiving Party acknowledges that any breach of this Agreement will cause irreparable harm to the Disclosing Party. In the event of a breach, the Disclosing Party shall be entitled to injunctive relief, specific performance, and monetary damages including but not limited to liquidated damages of $500,000 per incident of unauthorized disclosure. The Receiving Party shall bear all costs and attorney fees incurred by the Disclosing Party in enforcing this Agreement.
+
+7. INDEMNIFICATION
+
+The Receiving Party shall indemnify, defend, and hold harmless the Disclosing Party from and against any and all claims, damages, losses, costs, and expenses (including reasonable attorney fees) arising from or related to any breach or alleged breach of this Agreement by the Receiving Party. The Disclosing Party shall have no reciprocal indemnification obligation to the Receiving Party.
+
+8. LIMITATION OF LIABILITY
+
+The Disclosing Party's total liability under this Agreement shall not exceed the amount of $100 regardless of the nature of the claim. This limitation shall apply even if the Disclosing Party has been advised of the possibility of such damages. The Receiving Party expressly waives any right to consequential, incidental, or punitive damages against the Disclosing Party.
+
+9. GOVERNING LAW AND DISPUTE RESOLUTION
+
+This Agreement shall be governed by the laws of the State of Delaware without regard to conflicts of law principles. Any disputes arising under this Agreement shall be resolved exclusively in the courts of Delaware. The Receiving Party waives any right to a jury trial and agrees to binding arbitration at the sole discretion of the Disclosing Party.
+
+10. RETURN OF MATERIALS
+
+Upon termination or upon request by the Disclosing Party, the Receiving Party shall immediately return or destroy all Confidential Information and any copies thereof within five (5) business days. The Receiving Party shall provide written certification of such destruction. Failure to return materials within the specified timeframe shall result in a penalty of $10,000 per day of delay.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+Disclosing Party: TechVault Corporation
+Receiving Party: SmallStart Inc.
